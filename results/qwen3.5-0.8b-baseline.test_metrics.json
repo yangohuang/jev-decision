@@ -1,0 +1,10 @@
+{
+  "tag": "Qwen3.5-0.8B-baseline",
+  "test_metrics": {
+    "accuracy": 0.3375,
+    "ece": 0.011857230603694887,
+    "loss": 1.2103931171894073,
+    "record_accuracy": 0.0025
+  },
+  "n_items": 400
+}

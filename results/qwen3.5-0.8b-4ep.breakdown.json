@@ -1,0 +1,166 @@
+{
+  "workflow": {
+    "agent_trace_observability": {
+      "n": 500,
+      "acc": 0.73
+    },
+    "customer_service": {
+      "n": 500,
+      "acc": 0.792
+    },
+    "invoice_processing": {
+      "n": 500,
+      "acc": 0.822
+    },
+    "security_incidents": {
+      "n": 500,
+      "acc": 0.756
+    }
+  },
+  "type": {
+    "choice": {
+      "n": 600,
+      "acc": 0.7316666666666667
+    },
+    "score": {
+      "n": 600,
+      "acc": 0.8516666666666667
+    },
+    "noul": {
+      "n": 800,
+      "acc": 0.75
+    }
+  },
+  "question": {
+    "agent_trace_observability/action": {
+      "n": 100,
+      "acc": 0.71
+    },
+    "agent_trace_observability/needs_review": {
+      "n": 100,
+      "acc": 0.84
+    },
+    "agent_trace_observability/outcome": {
+      "n": 100,
+      "acc": 0.65
+    },
+    "agent_trace_observability/risk": {
+      "n": 100,
+      "acc": 0.76
+    },
+    "agent_trace_observability/urgency": {
+      "n": 100,
+      "acc": 0.69
+    },
+    "customer_service/action": {
+      "n": 100,
+      "acc": 0.64
+    },
+    "customer_service/category": {
+      "n": 100,
+      "acc": 0.94
+    },
+    "customer_service/churn_risk": {
+      "n": 100,
+      "acc": 0.81
+    },
+    "customer_service/needs_human": {
+      "n": 100,
+      "acc": 0.77
+    },
+    "customer_service/urgency": {
+      "n": 100,
+      "acc": 0.8
+    },
+    "invoice_processing/discrepancy_severity": {
+      "n": 100,
+      "acc": 0.82
+    },
+    "invoice_processing/disposition": {
+      "n": 100,
+      "acc": 0.69
+    },
+    "invoice_processing/duplicate": {
+      "n": 100,
+      "acc": 0.94
+    },
+    "invoice_processing/matches_order": {
+      "n": 100,
+      "acc": 0.96
+    },
+    "invoice_processing/urgency": {
+      "n": 100,
+      "acc": 0.7
+    },
+    "security_incidents/credential_compromise": {
+      "n": 100,
+      "acc": 0.75
+    },
+    "security_incidents/disposition": {
+      "n": 100,
+      "acc": 0.76
+    },
+    "security_incidents/severity": {
+      "n": 100,
+      "acc": 0.75
+    },
+    "security_incidents/true_positive": {
+      "n": 100,
+      "acc": 0.85
+    },
+    "security_incidents/urgency": {
+      "n": 100,
+      "acc": 0.67
+    }
+  },
+  "wf_type": {
+    "agent_trace_observability/choice": {
+      "n": 200,
+      "acc": 0.68
+    },
+    "agent_trace_observability/score": {
+      "n": 100,
+      "acc": 0.84
+    },
+    "agent_trace_observability/noul": {
+      "n": 200,
+      "acc": 0.725
+    },
+    "customer_service/choice": {
+      "n": 200,
+      "acc": 0.79
+    },
+    "customer_service/noul": {
+      "n": 200,
+      "acc": 0.805
+    },
+    "customer_service/score": {
+      "n": 100,
+      "acc": 0.77
+    },
+    "invoice_processing/noul": {
+      "n": 200,
+      "acc": 0.76
+    },
+    "invoice_processing/choice": {
+      "n": 100,
+      "acc": 0.69
+    },
+    "invoice_processing/score": {
+      "n": 200,
+      "acc": 0.95
+    },
+    "security_incidents/score": {
+      "n": 200,
+      "acc": 0.8
+    },
+    "security_incidents/choice": {
+      "n": 100,
+      "acc": 0.76
+    },
+    "security_incidents/noul": {
+      "n": 200,
+      "acc": 0.71
+    }
+  }
+}

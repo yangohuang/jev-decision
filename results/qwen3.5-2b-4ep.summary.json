@@ -1,0 +1,26 @@
+{
+  "run": "Qwen3.5-2B-jev-ep4",
+  "model": "Qwen3.5-2B",
+  "max_steps": -1,
+  "epochs": 4.0,
+  "lora_r": 16,
+  "lr": 0.0002,
+  "bs": 4,
+  "grad_accum": 8,
+  "effective_batch": 32,
+  "train_items": 1120,
+  "eval_items": 80,
+  "holdout": {
+    "accuracy": 0.83,
+    "ece": 0.0401658357679844,
+    "loss": 1.2491797083432903,
+    "record_accuracy": 0.475,
+    "fitted_types": [
+      0,
+      1,
+      2
+    ]
+  },
+  "peak_vram_gib": 3.8,
+  "train_minutes": 6.26
+}

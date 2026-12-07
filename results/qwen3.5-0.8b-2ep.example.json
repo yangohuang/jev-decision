@@ -1,0 +1,22 @@
+{
+  "team": {
+    "type": "choice",
+    "choice": "billing",
+    "confidence": 0.9954,
+    "probabilities": {
+      "billing": 0.9954,
+      "technical": 0.0005,
+      "sales": 0.0041
+    },
+    "answer": "billing"
+  },
+  "refund": {
+    "type": "noul",
+    "noul": 0.5082,
+    "answer": true,
+    "probabilities": {
+      "true": 0.5082,
+      "false": 0.4918
+    }
+  }
+}

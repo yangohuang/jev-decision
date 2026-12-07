@@ -1,0 +1,18 @@
+# 训练产物（LoRA 适配器、决策头）
+outputs/
+
+# 数据集（需自行下载，见 README）
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 日志与临时文件
+logs/
+*.log
+*.tmp
+.DS_Store

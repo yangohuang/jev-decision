@@ -1,0 +1,12 @@
+# 实测版本（Python 3.11，CUDA 13.0，RTX 4090）
+unsloth==2026.12.3
+unsloth_zoo==2026.12.2
+torch==2.14.1
+transformers==5.17.0
+peft==0.22.0
+trl==1.15.0
+datasets==4.8.5
+accelerate==1.16.0
+bitsandbytes==0.50.2
+modelscope==1.40.3
+numpy==2.4.6

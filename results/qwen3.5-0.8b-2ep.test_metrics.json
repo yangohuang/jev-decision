@@ -1,0 +1,10 @@
+{
+  "tag": "Qwen3.5-0.8B-jev",
+  "test_metrics": {
+    "accuracy": 0.702,
+    "ece": 0.028410139754414566,
+    "loss": 1.120316394796333,
+    "record_accuracy": 0.235
+  },
+  "n_items": 400
+}

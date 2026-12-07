@@ -1,0 +1,10 @@
+{
+  "tag": "Qwen3.5-2B-jev-ep4",
+  "test_metrics": {
+    "accuracy": 0.7825,
+    "ece": 0.05189314146339897,
+    "loss": 1.2633099812699757,
+    "record_accuracy": 0.3575
+  },
+  "n_items": 400
+}
